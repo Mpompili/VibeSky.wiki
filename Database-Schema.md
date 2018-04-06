@@ -24,7 +24,7 @@
 | `uploader_id` | integer | not null, foreign key |
 | `track_url` | string | not null, unique |
 + `uploader_id` references `users`
-+ index on `user_id`
++ index on `uploader_id`
 + index on `track_url`
 
 ### `Comments`
